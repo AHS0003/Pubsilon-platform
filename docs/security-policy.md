@@ -1,6 +1,5 @@
 # Pubsilon DevSecOps Platform — Security Policy
  
-**Status:** Proposed — Pending CTO Approval  
 **Project:** Pubsilon DevSecOps Platform
 
 ## 1. Purpose
