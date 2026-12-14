@@ -1,6 +1,5 @@
 # Pubsilon DevSecOps Platform — Technical Architecture
 
-**Version:** 1.0 Draft  
 **Status:** Proposed — Pending CTO Validation  
 **Project:** Pubsilon Internal DevSecOps Platform
 
